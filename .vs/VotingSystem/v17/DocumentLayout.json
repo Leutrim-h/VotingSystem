@@ -35,7 +35,7 @@
       "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\voterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|c:\\users\\dell\\desktop\\agoniprojekt\\votingsystem\\votingsystem\\repositories\\resultsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\repositories\\resultsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\resultsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -63,7 +63,7 @@
       "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|c:\\users\\dell\\desktop\\agoniprojekt\\votingsystem\\votingsystem\\models\\partyvotesresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\models\\partyvotesresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\partyvotesresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -98,8 +98,7 @@
               "RelativeToolTip": "VotingSystem\\Repositories\\VoterRepository.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAqwEMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:17:17.784Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:17:17.784Z"
             },
             {
               "$type": "Document",
@@ -111,8 +110,7 @@
               "RelativeToolTip": "VotingSystem\\Services\\database.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:16:47.334Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:16:47.334Z"
             },
             {
               "$type": "Document",
@@ -124,8 +122,7 @@
               "RelativeToolTip": "VotingSystem\\Services\\ResultsService.cs",
               "ViewState": "AgIAAIkAAAAAAAAAAAAqwKAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T00:24:58.434Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T00:24:58.434Z"
             },
             {
               "$type": "Document",
@@ -137,8 +134,7 @@
               "RelativeToolTip": "VotingSystem\\Services\\VotingService.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T23:49:43.973Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T23:49:43.973Z"
             },
             {
               "$type": "Document",
@@ -150,8 +146,7 @@
               "RelativeToolTip": "VotingSystem\\UI\\menu.cs",
               "ViewState": "AgIAAB8BAAAAOjMzMzMbwC4BAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:16:10.188Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:16:10.188Z"
             },
             {
               "$type": "Document",
@@ -163,8 +158,7 @@
               "RelativeToolTip": "VotingSystem\\UI\\ResultsMenu.cs",
               "ViewState": "AgIAAAIAAACgzczMzMwgwC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T00:24:15.401Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T00:24:15.401Z"
             },
             {
               "$type": "Document",
@@ -189,8 +183,7 @@
               "RelativeToolTip": "VotingSystem\\Repositories\\VoteRepository.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAqwFIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:52:41.258Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:52:41.258Z"
             },
             {
               "$type": "Document",
@@ -202,8 +195,7 @@
               "RelativeToolTip": "VotingSystem\\Repositories\\ResultsRepository.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:36:54.781Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T19:36:54.781Z"
             },
             {
               "$type": "Document",
@@ -215,8 +207,7 @@
               "RelativeToolTip": "VotingSystem\\Repositories\\partyRepository.cs",
               "ViewState": "AgIAAEEAAACAMzMzMzMrwEcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T01:06:10.36Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T01:06:10.36Z"
             },
             {
               "$type": "Document",
@@ -228,8 +219,7 @@
               "RelativeToolTip": "VotingSystem\\Repositories\\DbConnectionFactory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:26:15.636Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:26:15.636Z"
             },
             {
               "$type": "Document",
@@ -241,8 +231,7 @@
               "RelativeToolTip": "VotingSystem\\Repositories\\CandidateRepository.cs",
               "ViewState": "AgIAAFoAAAAAYWZmZmYGwGgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:40:55.848Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:40:55.848Z"
             },
             {
               "$type": "Document",
@@ -254,8 +243,7 @@
               "RelativeToolTip": "VotingSystem\\Models\\voter.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:18:10.434Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:18:10.434Z"
             },
             {
               "$type": "Document",
@@ -267,8 +255,7 @@
               "RelativeToolTip": "VotingSystem\\Models\\vote.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:51:50.587Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:51:50.587Z"
             },
             {
               "$type": "Document",
@@ -280,8 +267,7 @@
               "RelativeToolTip": "VotingSystem\\Models\\person.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:17:47.094Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:17:47.094Z"
             },
             {
               "$type": "Document",
@@ -293,8 +279,7 @@
               "RelativeToolTip": "VotingSystem\\Models\\PartyVotesResult.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:33:47.508Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T19:33:47.508Z"
             },
             {
               "$type": "Document",
@@ -306,8 +291,7 @@
               "RelativeToolTip": "VotingSystem\\Models\\Party.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T00:25:40.738Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T00:25:40.738Z"
             },
             {
               "$type": "Document",
@@ -319,8 +303,7 @@
               "RelativeToolTip": "VotingSystem\\Models\\candidate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T22:18:32.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T22:18:32.276Z"
             },
             {
               "$type": "Document",
