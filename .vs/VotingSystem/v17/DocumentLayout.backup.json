@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|c:\\users\\dell\\desktop\\agoniprojekt\\votingsystem\\votingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\services\\resultsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\services\\resultsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|c:\\users\\dell\\desktop\\agoniprojekt\\votingsystem\\votingsystem\\repositories\\resultsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\resultsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|c:\\users\\dell\\desktop\\agoniprojekt\\votingsystem\\votingsystem\\models\\partyvotesresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\partyvotesresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\ui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\ui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\repositories\\partyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\partyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\repositories\\candidaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\candidaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\ui\\resultsmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\ui\\resultsmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\models\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\repositories\\voterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\voterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\repositories\\voterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\voterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\services\\votingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\services\\votingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\services\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\services\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\repositories\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\repositories\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\models\\voter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\voter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\votingsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4AF55CED-6490-4EAC-8627-2C88114C424A}|VotingSystem\\VotingSystem.csproj|solutionrelative:votingsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResultsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\ResultsRepository.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Repositories\\ResultsRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\ResultsRepository.cs*",
+              "RelativeToolTip": "VotingSystem\\Repositories\\ResultsRepository.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:36:54.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartyVotesResult.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\PartyVotesResult.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Models\\PartyVotesResult.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\PartyVotesResult.cs*",
+              "RelativeToolTip": "VotingSystem\\Models\\PartyVotesResult.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:33:47.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "partyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\partyRepository.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Repositories\\partyRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\partyRepository.cs",
+              "RelativeToolTip": "VotingSystem\\Repositories\\partyRepository.cs",
+              "ViewState": "AgIAAEEAAACAMzMzMzMrwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T01:06:10.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VotingService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Services\\VotingService.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Services\\VotingService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Services\\VotingService.cs",
+              "RelativeToolTip": "VotingSystem\\Services\\VotingService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T23:49:43.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultsService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Services\\ResultsService.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Services\\ResultsService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Services\\ResultsService.cs*",
+              "RelativeToolTip": "VotingSystem\\Services\\ResultsService.cs*",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAqwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:24:58.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Program.cs",
+              "RelativeToolTip": "VotingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:07:38.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "candidate.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\candidate.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Models\\candidate.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\candidate.cs",
+              "RelativeToolTip": "VotingSystem\\Models\\candidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:18:32.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Party.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\Party.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Models\\Party.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\Party.cs",
+              "RelativeToolTip": "VotingSystem\\Models\\Party.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:25:40.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CandidateRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\CandidateRepository.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Repositories\\CandidateRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\CandidateRepository.cs",
+              "RelativeToolTip": "VotingSystem\\Repositories\\CandidateRepository.cs",
+              "ViewState": "AgIAAFoAAAAAYWZmZmYGwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:40:55.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "menu.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\UI\\menu.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\UI\\menu.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\UI\\menu.cs",
+              "RelativeToolTip": "VotingSystem\\UI\\menu.cs",
+              "ViewState": "AgIAAB8BAAAAOjMzMzMbwC4BAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:16:10.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResultsMenu.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\UI\\ResultsMenu.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\UI\\ResultsMenu.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\UI\\ResultsMenu.cs",
+              "RelativeToolTip": "VotingSystem\\UI\\ResultsMenu.cs",
+              "ViewState": "AgIAAAIAAACgzczMzMwgwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:24:15.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VoterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\VoterRepository.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Repositories\\VoterRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\VoterRepository.cs",
+              "RelativeToolTip": "VotingSystem\\Repositories\\VoterRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAqwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:17:17.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\VoteRepository.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Repositories\\VoteRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\VoteRepository.cs",
+              "RelativeToolTip": "VotingSystem\\Repositories\\VoteRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:52:41.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "database.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Services\\database.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Services\\database.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Services\\database.cs",
+              "RelativeToolTip": "VotingSystem\\Services\\database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:16:47.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Repositories\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Repositories\\DbConnectionFactory.cs",
+              "RelativeToolTip": "VotingSystem\\Repositories\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:26:15.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "voter.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\voter.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Models\\voter.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\voter.cs",
+              "RelativeToolTip": "VotingSystem\\Models\\voter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:18:10.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "vote.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\vote.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Models\\vote.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\vote.cs",
+              "RelativeToolTip": "VotingSystem\\Models\\vote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:51:50.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "person.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\person.cs",
+              "RelativeDocumentMoniker": "VotingSystem\\Models\\person.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\Models\\person.cs",
+              "RelativeToolTip": "VotingSystem\\Models\\person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T22:17:47.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\App.config",
+              "RelativeDocumentMoniker": "VotingSystem\\App.config",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\AgoniProjekt\\VotingSystem\\VotingSystem\\App.config",
+              "RelativeToolTip": "VotingSystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-13T22:21:23.762Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
