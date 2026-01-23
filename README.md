@@ -38,4 +38,4 @@ me foreign keys dhe indekse për performancë.
 4. Run aplikacionin në Visual Studio
 
 ## Autori
-Leotrim Hajra
+Leutrim Hajra
